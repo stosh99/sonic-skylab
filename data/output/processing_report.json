@@ -1,0 +1,494 @@
+{
+  "summary": {
+    "total_items": 1057,
+    "completed": 1057,
+    "failed": 0,
+    "success_rate": 100.0,
+    "total_duration_seconds": 1395.4055931568146,
+    "total_cost": 0.10904790000000052,
+    "total_tokens": 437747,
+    "timestamp": "2025-11-24T07:05:03.292643"
+  },
+  "product_lines": [
+    {
+      "code": "1200",
+      "name": "CORRUGATED - STOCK",
+      "total_items": 475,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1210",
+      "name": "CORRUGATED - CUSTOM",
+      "total_items": 44,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "3070",
+      "name": "PROTECT - EQUIPMENT",
+      "total_items": 5,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "3045",
+      "name": "PROTECT - LOOSE FILL",
+      "total_items": 6,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "3015",
+      "name": "PROTECT - MAILERS",
+      "total_items": 39,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1500",
+      "name": "WAREHOUSE - TAGS & TIES",
+      "total_items": 2,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1420",
+      "name": "POLY - ENVELOPES",
+      "total_items": 7,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1955",
+      "name": "JANSAN - ABSORBANTS",
+      "total_items": 2,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "4120",
+      "name": "WAREHOUSE - TUBES",
+      "total_items": 15,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "3025",
+      "name": "PROTECT - EPS/PE FOAM",
+      "total_items": 12,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1235",
+      "name": "PAPER - BAGS",
+      "total_items": 4,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1250",
+      "name": "MISC - SUPPLIES",
+      "total_items": 3,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1442",
+      "name": "LABELS - PRE PRINTED",
+      "total_items": 8,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1315",
+      "name": "TAPE - EQUIPMENT",
+      "total_items": 6,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1945",
+      "name": "JANSAN - ODOR CONTROL",
+      "total_items": 8,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1930",
+      "name": "JANSAN - TOWEL & TISSUE",
+      "total_items": 33,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1900",
+      "name": "JANSAN",
+      "total_items": 12,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1960",
+      "name": "JANSAN - FOOD SERVICE",
+      "total_items": 12,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1225",
+      "name": "PAPER - SHEETS & ROLLS",
+      "total_items": 12,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "3005",
+      "name": "PROTECT - BUBBLE ROLL",
+      "total_items": 16,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "3055",
+      "name": "PROTECT - PAPER",
+      "total_items": 8,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1440",
+      "name": "LABELS",
+      "total_items": 11,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1400",
+      "name": "POLY - STOCK BAGS",
+      "total_items": 89,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1140",
+      "name": "STRETCH FILM - EQUIPMENT",
+      "total_items": 1,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "3010",
+      "name": "PROTECT - FOAM ROLL",
+      "total_items": 4,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "2000",
+      "name": "WAREHOUSE SUPPLIES",
+      "total_items": 1,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1401",
+      "name": "POLY - STOCK SHEET TUBE",
+      "total_items": 9,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1915",
+      "name": "JANSAN - HAND & SKIN CARE",
+      "total_items": 10,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1220",
+      "name": "CHIPBOARD - SHEET & BOXES",
+      "total_items": 6,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1910",
+      "name": "JANSAN - GLOVES",
+      "total_items": 7,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1940",
+      "name": "JANSAN - CAN LINER",
+      "total_items": 30,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1970",
+      "name": "JANSAN - EQUIPMENT",
+      "total_items": 4,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "3040",
+      "name": "PROTECT - INSTAPAK",
+      "total_items": 2,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1950",
+      "name": "JANSAN - CHEMICALS",
+      "total_items": 16,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1306",
+      "name": "TAPE - SPECIALTY",
+      "total_items": 16,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1100",
+      "name": "STRETCH FILM - HAND",
+      "total_items": 17,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1305",
+      "name": "TAPE - WATER ACTIVATED",
+      "total_items": 12,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1303",
+      "name": "TAPE - ACRYLIC HAND",
+      "total_items": 23,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1030",
+      "name": "SEALS - STEEL",
+      "total_items": 2,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1020",
+      "name": "STRAPPING - EQUIPMENT",
+      "total_items": 3,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "3020",
+      "name": "PROTECT - PILLOWS",
+      "total_items": 5,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1301",
+      "name": "TAPE - HOT MELT HAND",
+      "total_items": 6,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1600",
+      "name": "EDGEBOARD",
+      "total_items": 10,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1040",
+      "name": "SEALS - BUCKLES",
+      "total_items": 1,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1035",
+      "name": "SEALS - POLY",
+      "total_items": 3,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "3050",
+      "name": "PROTECT - PULP",
+      "total_items": 2,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1012",
+      "name": "STRAPPING - PPY",
+      "total_items": 7,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1125",
+      "name": "STRETCH FILM - COLORED",
+      "total_items": 2,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1407",
+      "name": "POLY - CUSTOM BAG",
+      "total_items": 2,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1000",
+      "name": "STRAPPING - STEEL",
+      "total_items": 3,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1110",
+      "name": "STRETCH FILM - MACHINE",
+      "total_items": 4,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1302",
+      "name": "TAPE - HOT MELT MACHINE",
+      "total_items": 1,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1935",
+      "name": "JANSAN - WIPER RAG TOWEL",
+      "total_items": 4,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1920",
+      "name": "JANSAN - SAFETY",
+      "total_items": 3,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1304",
+      "name": "TAPE - ACRYLIC MACHINE",
+      "total_items": 1,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1230",
+      "name": "PAPER - SINGLEFACE",
+      "total_items": 4,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1830",
+      "name": "CONSTRUCTION - STAPLES",
+      "total_items": 3,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1300",
+      "name": "TAPE",
+      "total_items": 2,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "5010",
+      "name": "OFFICE SUPPLIES",
+      "total_items": 1,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    },
+    {
+      "code": "1965",
+      "name": "JANSAN - FACILITIES",
+      "total_items": 1,
+      "completed": 0,
+      "failed": 0,
+      "duration_seconds": 0.0
+    }
+  ]
+}

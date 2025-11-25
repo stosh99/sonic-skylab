@@ -1,0 +1,956 @@
+[
+  {
+    "itemcode": "0010707071",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "JELLCO CONTAINER INC",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 7,
+      "width_inches": 7,
+      "height_inches": 7,
+      "material": "Kraft",
+      "quantities_per_bundle": 25,
+      "quantities_per_pallet": 1125,
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0010904041",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "CD CONTAINER INC",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 9,
+      "width_inches": 4,
+      "height_inches": 4,
+      "material": "Kraft",
+      "quantities_per_bundle": 25,
+      "quantities_per_pallet": 2500,
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0011010101",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "MCKINLEY PAPER & PACKAGING CO",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 10,
+      "width_inches": 10,
+      "height_inches": 10,
+      "material": "Kraft",
+      "quantities_per_bundle": 25,
+      "quantities_per_pallet": 750,
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0011208041",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "MCKINLEY PAPER & PACKAGING CO",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 12,
+      "width_inches": 8,
+      "height_inches": 4,
+      "material": "Kraft",
+      "quantities_per_bundle": 25,
+      "quantities_per_pallet": 1000,
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0011210081",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "MCKINLEY PAPER & PACKAGING CO",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 12,
+      "width_inches": 10,
+      "height_inches": 8,
+      "material": "Kraft",
+      "quantities_per_bundle": 25,
+      "quantities_per_pallet": 750,
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0011212051",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "JELLCO CONTAINER INC",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 12,
+      "width_inches": 12,
+      "height_inches": 5,
+      "material": "Kraft",
+      "quantities_per_bundle": 25,
+      "quantities_per_pallet": 500,
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0011212241",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "PACIFIC QUALITY PACKAGING  CORP",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 12,
+      "width_inches": 12,
+      "height_inches": 24,
+      "material": "Kraft",
+      "quantities_per_bundle": 25,
+      "quantities_per_pallet": 250,
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0011410061",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "MCKINLEY PAPER & PACKAGING CO",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 14,
+      "width_inches": 10,
+      "height_inches": 6,
+      "material": "Kraft",
+      "quantities_per_bundle": 25,
+      "quantities_per_pallet": 750,
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0011410101",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "SMURFIT KAPPA NORTH AMERICA LLC",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 14,
+      "width_inches": 10,
+      "height_inches": 10,
+      "material": "Kraft",
+      "quantities_per_bundle": 25,
+      "quantities_per_pallet": 750,
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0011414091",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "MCKINLEY PAPER & PACKAGING CO",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 14,
+      "width_inches": 14,
+      "height_inches": 9,
+      "material": "Kraft",
+      "quantities_per_bundle": 25,
+      "quantities_per_pallet": 500,
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0011414141",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "SMURFIT KAPPA NORTH AMERICA LLC",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 14,
+      "width_inches": 14,
+      "height_inches": 14,
+      "material": "Kraft",
+      "quantities_per_bundle": 20,
+      "quantities_per_pallet": 560,
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0011612041",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "MCKINLEY PAPER & PACKAGING CO",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 16,
+      "width_inches": 12,
+      "height_inches": 4,
+      "material": "Kraft",
+      "quantities_per_bundle": 25,
+      "quantities_per_pallet": 500,
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0011612101",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "MCKINLEY PAPER & PACKAGING CO",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 16,
+      "width_inches": 12,
+      "height_inches": 10,
+      "material": "Kraft",
+      "quantities_per_bundle": 25,
+      "quantities_per_pallet": 500,
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0012006061",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "JELLCO CONTAINER INC",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 20,
+      "width_inches": 6,
+      "height_inches": 6,
+      "material": "Kraft",
+      "quantities_per_bundle": 25,
+      "quantities_per_pallet": 1000,
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0012020121",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "JELLCO CONTAINER INC",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 20,
+      "width_inches": 20,
+      "height_inches": 12,
+      "weight": "200#",
+      "material": "Kraft",
+      "flute_type": "C",
+      "quantities_per_bundle": 15,
+      "quantities_per_pallet": 270
+    }
+  },
+  {
+    "itemcode": "0012418121",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "JELLCO CONTAINER INC",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 24,
+      "width_inches": 18,
+      "height_inches": 12,
+      "weight": "200#",
+      "material": "Kraft",
+      "flute_type": "C",
+      "quantities_per_bundle": 15,
+      "quantities_per_pallet": 270,
+      "pallet_dimensions": "36X60",
+      "fork_entry": "on 60"
+    }
+  },
+  {
+    "itemcode": "0014412121",
+    "description": null,
+    "productline": 1200,
+    "productline_desc": "CORRUGATED - STOCK",
+    "vendor_name": "BOX EXPRESS",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 44,
+      "width_inches": 12,
+      "height_inches": 12,
+      "weight": "200#",
+      "material": "Kraft",
+      "flute_type": "C",
+      "quantities_per_bundle": 15,
+      "quantities_per_pallet": 270
+    }
+  },
+  {
+    "itemcode": "0500175632",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "EXPRESS PACKAGING",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 48,
+      "width_inches": 40,
+      "height_inches": 36,
+      "weight_pounds": 275,
+      "material": "Kraft",
+      "flute_type": "C-Flute",
+      "quantity_per_pallet": 150,
+      "technical_specifications": {
+        "ect_rating": null,
+        "thickness": null
+      }
+    }
+  },
+  {
+    "itemcode": "0501094561",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "BOX EXPRESS",
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 29.375,
+      "width_inches": 108,
+      "weight_pounds": 200,
+      "material": "C-Fl Kr Pl",
+      "quantity_per_sheet": 1,
+      "estimation_number": 2405130851
+    }
+  },
+  {
+    "itemcode": "0501094562",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "BOX EXPRESS",
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 108,
+      "width_inches": 20,
+      "weight_pounds": 200,
+      "material": "C-Fl Kr Pl",
+      "quantity_per_sheet": 1,
+      "estimation_number": 2406051653
+    }
+  },
+  {
+    "itemcode": "0501111943",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "WESTERN CORRUGATED DESIGN",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 96,
+      "width_inches": 24,
+      "height_inches": 5,
+      "material": "Kraft",
+      "color": "Plain",
+      "quantity_per_bundle": 1,
+      "item_number": "#502287"
+    }
+  },
+  {
+    "itemcode": "0501492561",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "BOX EXPRESS",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 17.75,
+      "width_inches": 15.25,
+      "height_inches": 9,
+      "material": "Kraft",
+      "quantity_per_bundle": null,
+      "quantity_per_pallet": null,
+      "ect_rating": 200,
+      "flute_type": "RSC",
+      "thickness": null,
+      "color": "Plain"
+    }
+  },
+  {
+    "itemcode": "0501492562",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "BOX EXPRESS",
+    "quality_score": 83,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 17.75,
+      "width_inches": 15.25,
+      "height_inches": 6,
+      "material": "Kraft",
+      "color": "Plain",
+      "technical_specifications": {
+        "ect_rating": 200,
+        "flute_type": "RSC",
+        "thickness": null
+      }
+    }
+  },
+  {
+    "itemcode": "0501872621",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "JELLCO CONTAINER INC",
+    "quality_score": 83,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 15.5,
+      "width_inches": 11.5,
+      "height_inches": 10,
+      "material": "Kraft",
+      "ect_rating": 32,
+      "packaging_type": "RSC"
+    }
+  },
+  {
+    "itemcode": "0501872623",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": null,
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 23.5,
+      "width_inches": 15.5,
+      "height_inches": 12,
+      "material": "Kraft",
+      "quantities_per_pallet": 300,
+      "ect_rating": 32,
+      "flute_type": "C-Flute"
+    }
+  },
+  {
+    "itemcode": "0502246014",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "CALIFORNIA BOX CO",
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 36,
+      "width_inches": 12,
+      "height_inches": 24,
+      "weight": "200#",
+      "material": "C-Fl Kr Pl",
+      "quantity_per_bundle": 1,
+      "technical_specifications": {
+        "ect_rating": "200#"
+      }
+    }
+  },
+  {
+    "itemcode": "0502246017",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "MCKINLEY PAPER & PACKAGING CO",
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 52,
+      "width_inches": 82,
+      "weight_pounds": 275,
+      "material": "Kraft",
+      "color": "Plain",
+      "quantities_per_pallet": "MUST BE ON WOODED PLTS",
+      "technical_specifications": {
+        "flute_type": "DW"
+      }
+    }
+  },
+  {
+    "itemcode": "050331565",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "BOX EXPRESS",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "dimensions_length_inches": 9.5,
+      "dimensions_width_inches": 5.75,
+      "dimensions_height_inches": 2.75,
+      "weight": "200#",
+      "material": "corrugated",
+      "color": "white",
+      "quantities_per_bundle": 3,
+      "technical_specifications_ect_rating": 200,
+      "technical_specifications_flute_type": "B"
+    }
+  },
+  {
+    "itemcode": "0508694510",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "CD CONTAINER INC",
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 25,
+      "width_inches": 16.125,
+      "height_inches": 1.375,
+      "material": "Kraft",
+      "color": "White",
+      "flute_type": "B Flute",
+      "technical_specifications": {
+        "ect_rating": 200,
+        "thickness_inches": 1.375
+      }
+    }
+  },
+  {
+    "itemcode": "0508694511",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "BOX EXPRESS",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 3.6875,
+      "width_inches": 3.6875,
+      "height_inches": 14,
+      "material": "KRAFT",
+      "ect_rating": 32,
+      "flute_type": "C-Fl",
+      "quantity_per_bundle": 5,
+      "est_number": 2309250902
+    }
+  },
+  {
+    "itemcode": "050869459",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "BOX EXPRESS",
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 4.3125,
+      "width_inches": 4.3125,
+      "height_inches": 4.125,
+      "material": "Kraft",
+      "ect_rating": 32,
+      "flute_type": "C"
+    }
+  },
+  {
+    "itemcode": "0509090710",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "EXPRESS PACKAGING",
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 30.375,
+      "width_inches": 30.375,
+      "height_inches": 1.75,
+      "material": "Kraft",
+      "color": "Plain",
+      "quantity_per_bundle": 200,
+      "file_number": 247593
+    }
+  },
+  {
+    "itemcode": "050991226",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "MCKINLEY PAPER & PACKAGING CO",
+    "quality_score": 83,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 17.375,
+      "width_inches": 13.5,
+      "height_inches": 6,
+      "material": "Kraft",
+      "flute_type": "C-Flute",
+      "ect_rating": 200
+    }
+  },
+  {
+    "itemcode": "1641509101",
+    "description": null,
+    "productline": 1210,
+    "productline_desc": "CORRUGATED - CUSTOM",
+    "vendor_name": "JELLCO CONTAINER INC",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "part_number": "4PK PULP CTN",
+      "length_inches": 15.625,
+      "width_inches": 9.875,
+      "height_inches": 10.5,
+      "quantities_per_pallet": 500,
+      "quantities_per_bundle": 25,
+      "technical_specifications": {
+        "ect_rating": "200#",
+        "flute_type": "C-Fl",
+        "thickness": "1P/1C"
+      },
+      "color": "Black",
+      "warnings": [
+        "USE ALCOHOL WARNING PLATE",
+        "PROP65 PLATE ADDED AS OF 20-FEB-19"
+      ],
+      "print_description": "BMC",
+      "size_change_date": "20-FEB-15"
+    }
+  },
+  {
+    "itemcode": "27502042",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 83,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 4,
+      "width_inches": 2,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantities_per_case": 10000,
+      "thickness_mil": 2
+    }
+  },
+  {
+    "itemcode": "27503044",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 4,
+      "width_inches": 3,
+      "thickness_mil": 4,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantities_per_case": 5000,
+      "sku": "40F-0304"
+    }
+  },
+  {
+    "itemcode": "27503064",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 6,
+      "width_inches": 3,
+      "thickness_mil": 4,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantities_per_case": 2000,
+      "sku": "40F-0306"
+    }
+  },
+  {
+    "itemcode": "27503124",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 83,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 12,
+      "width_inches": 3,
+      "thickness_mil": 4,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantities_per_case": 1000
+    }
+  },
+  {
+    "itemcode": "27504054",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 4,
+      "width_inches": 5,
+      "thickness_mil": 0.004,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantities_per_case": 2000,
+      "sku": "40F-0405"
+    }
+  },
+  {
+    "itemcode": "27504062",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 4,
+      "width_inches": 6,
+      "thickness_mil": 2,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantities_per_case": 5000,
+      "sku": "20F-0406"
+    }
+  },
+  {
+    "itemcode": "27504064",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 4,
+      "width_inches": 6,
+      "thickness_mil": 4,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantities_per_case": 2000,
+      "sku": "40F-0406"
+    }
+  },
+  {
+    "itemcode": "27505054",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 83,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 5,
+      "width_inches": 5,
+      "thickness_mil": 4,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantities_per_case": 1000
+    }
+  },
+  {
+    "itemcode": "27505072",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 83,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 5,
+      "width_inches": 7,
+      "thickness_mil": 2,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantities_per_case": 2000
+    }
+  },
+  {
+    "itemcode": "27505084",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 83,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 5,
+      "width_inches": 8,
+      "thickness_mil": 4,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantities_per_case": 1000
+    }
+  },
+  {
+    "itemcode": "27505154",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 83,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 15,
+      "width_inches": 5,
+      "thickness_mil": 4,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantities_per_case": 1000
+    }
+  },
+  {
+    "itemcode": "27506082",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 83,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 6,
+      "width_inches": 8,
+      "thickness_mil": 2,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantities_per_case": 2000
+    }
+  },
+  {
+    "itemcode": "27506084",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 83,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 6,
+      "width_inches": 8,
+      "thickness_mil": 4,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantities_per_case": 1000
+    }
+  },
+  {
+    "itemcode": "27507123",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 83,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 7,
+      "width_inches": 12,
+      "thickness_mil": 3,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantities_per_case": 1000
+    }
+  },
+  {
+    "itemcode": "2750810",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 8,
+      "width_inches": 10,
+      "thickness_mil": 1,
+      "material": "Linear Low Density Polyethylene",
+      "color": "Clear",
+      "quantity_per_case": 1000,
+      "sku": "7F0810"
+    }
+  },
+  {
+    "itemcode": "27508101",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "SEWING COLLECTION INC",
+    "quality_score": 93,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 10,
+      "width_inches": 8,
+      "thickness_mil": 1,
+      "material": "polyethylene",
+      "color": "clear",
+      "quantities_per_case": 1000,
+      "suffocation_warning_languages": 3
+    }
+  },
+  {
+    "itemcode": "27508104",
+    "description": null,
+    "productline": 1400,
+    "productline_desc": "POLY - STOCK BAGS",
+    "vendor_name": "ELKAY PLASTICS CO INC",
+    "quality_score": 88,
+    "recommendation": "ACCEPT",
+    "attributes": {
+      "length_inches": 8,
+      "width_inches": 10,
+      "thickness_mil": 4,
+      "material": "Low Density Polyethylene",
+      "color": "Clear",
+      "quantity_per_case": 1000,
+      "sku": "40F-0810"
+    }
+  }
+]

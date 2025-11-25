@@ -1,0 +1,23 @@
+# CrewAI and AI Libraries
+crewai==0.86.0
+crewai-tools==0.17.0
+openai==1.58.1
+anthropic==0.40.0
+
+# Data Processing
+pandas==2.2.3
+openpyxl==3.1.5
+
+# Async and Rate Limiting
+aiohttp==3.11.10
+asyncio-throttle==1.0.2
+tenacity==9.0.0
+
+# Validation and Config
+pydantic==2.10.3
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+
+# Utilities
+rich==13.9.4
+tqdm==4.67.1

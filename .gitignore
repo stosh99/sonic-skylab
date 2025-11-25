@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data
+data/cache/
+*.db
+*.sqlite3
+
+# Logs
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
